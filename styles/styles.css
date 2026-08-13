@@ -1,0 +1,31 @@
+/* selector(etiqueta,class,id) {
+ propiedad: valor;
+} */
+ /* font-family:Nunito Sans */
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Roboto&display=swap');
+/* font-family: "Nunito Sans", sans-serif; */
+body{
+   background-color: #FDF0D5;
+   font-family: "Nunito Sans", sans-serif;
+}
+
+ h1{
+    color: #0D1B2A;
+    font-size: 2.5rem;
+    
+ } 
+ p{
+    color:#0D1B2A;
+    font-size: 1.25rem;
+ }
+ .cafes {
+    color: #1B263B;
+    font-size: 1.25rem;
+    font-weight: 400;
+ }
+ .h2{
+   color: #14213D;
+ }
+ .h3{
+   color: #14213D;
+ }
